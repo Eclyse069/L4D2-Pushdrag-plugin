@@ -1,3 +1,7 @@
+已迁移至https://github.com/Eclyse069/L4D2-Plugins-AiWorks
+
+
+
 L4D2-Pushdrag-plugin
 This is L4D2 Grab plugin for Pushdrag Ultimate FIX, you can grab teammate and item or prop. add many function.
 admin can grab special infected. and can be use grab in spectators mode.
